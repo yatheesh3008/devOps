@@ -1,0 +1,138 @@
+Course : DevOps
+
+Day-1 -> Intro to DevOps.
+Day-2 -> SCM and Maven
+Day-3 -> Jenkins and CI Pipeline
+Day-4 -> Quality Aspects
+Day-5 -> Revision and pipeline types
+
+Waterfall Model: Requirement Analysis -> Designing -> Coding -> Testing -> Development
+Cost of rework, Entire project will be delivered at the end of the cycle
+
+Agile: 14 days sprint, Quick time to market. Develop software amidst requirement volatility.
+
+Agile is a time bound, iterative approach to software delivery that build software incrementary from the start of the project.
+
+				Agile Model    				Waterfall Model
+
+1. Development cycle times	Week/Days				months/quarters
+2. Deployment			Feature/requirements wise		All/none
+3. Response to Change		Quick					Slow
+
+Values of Agile:
+1. Individual and Interactions over processes and tools.
+2. Working software over comprehensive documentation.
+3. Costumer Collaboration over contract negotiation. 
+
+Principles of Agile:
+-> 12 principles
+	1. Highest priority for any team is to satisfy the customer through early and continuous delivery of valuable software.
+	2. Deliver working software frequently, from a couple of weeks to a couple of weeks to a couple of months.	
+	3. Business people and developers must work together daily throughout the project.
+	4. Working software is the primary measure of progress.
+
+Different types of Agile:
+	1. Scrum: Used in Development project
+	2. Kanban: Used in maintenance project
+	3. Extreme Programming: TDD, BDD, CI, refracting: Used along with the other flavour of Agile
+	4. Lean Methodology: Waste Management
+	
+
+CI -> Continuous Integration: A software development practice that requires members of the team to integrate their work frequently.
+
+(Dev1, Dev2, Dev3)------>SCM----->CI(Jenkins)
+
+1. Code Analysis(Static or Dynamic)
+2. Unit Testing
+3. Code Coverage
+4. Build a Deployable
+
+CD -> Continuous Delivery: A process of taking the builds through higher environments performing incremental validation.
+CI------>Deployable------>CD
+
+1. Environment Provisioning for testing
+2. Testing(QA)
+3. Deployment or pre-production
+4. Release Management
+5. Environment Provisioning for Production
+6. Deployment and release to production
+
+DevOps:(Dev(dev + QA)+Ops(release mgmt.,Infra mgmt.,Security, Support))
+at all times SLA's are meet
+
+Business------>((Dev & QA)<-------->Ops(Production))--------->Release Management
+
+- involves a collaborative working of Development, testing, infrastructure, operations teams work together with a unified process, metrics and goals.
+- Collaboration and Automationx
+- maturity is measured by speed, frequency, stability and quality of releases.
+
+DevOps workflow: Planning-->Build-->Test-->release-->Deployment-->Operations and Monitoring
+
+Aspects for adoption of DevOps in projects 
+
+1. People Aspect(Alignment of teams)
+
+Model1: Separate Dev and Ops team
+
+- Interventions planned at regular intervals
+- Teams will keep separate backlogs but take each others stories in backlogs
+- Ops teams get knowledge about upcoming features, major design changes, possible impact on production.
+- Dev team understands what causes outages/defects better, improves Dev Process to reduce impact.
+
+Model2: One team with Ops extension
+
+- A horizontal team forms a backbone for all development teams.
+- It provides 24X7 support and performs tasks which have higher impact
+- Ops representative with focus on all the Ops activities which are this team/application specific, which all centralized Ops activities will be taken by horizontal Ops team.
+
+Model3: Pure DevOps
+- Teams has single backlog with both Dev and Ops tasks
+- Each team member is capable of selecting any item and work on it.
+
+Product Owner: Maintain Product Backlog
+Release Manager: Overall responsibility of release management
+Scrum Master: Ensure impediment free execution by Dev and Ops team.
+
+2. Process Aspect (Alignment of process)(Measurement and Optimization)
+
+Model1: Dev and Ops separate
+
+- Dev: Scrum, Ops: ITIL
+- Governance team for conflict resolution
+- few team members cross-participate In daily standups
+
+Model2: Dev and Ops Separate but following similar process
+
+- Dev: Scrum, Ops: Kanban
+- Two different Product backlogs(PB) but single Product Owner
+- Dev team works on user stories and Ops team works on higher priority Kanban Product backlog
+- Daily standup by both teams
+
+Model3: Unified Process
+
+- Single DevOps team: Scrumban model
+- Single Product Owner with one Product Backlog
+- Based on history, planned vs unplanned efforts considered across
+- Team work 
+
+3. Technology Aspect(Alignment of capabilities)(Tool stack and Implementation)
+
+Dev: Version control, Static/Dynamic Code Quality Analysis, Build Automation, baseline in Artifact repository, CI
+
+Testing: Functional, Performance, Acceptance
+
+Infra: Database Deployment, CD Automation, Release Management
+
+Ops: Incident Management tools, Monitoring and Dashboard
+
+Big Room Planning: this brings all the stakeholders who are responsible for delivery of software (business, dev, test, program management teams) together in a single room for about two days.
+
+Feature Toggle: When new features/enhancements need to be released to all/chosen user base into a live system without needing to change the code.
+
+Microservices: It is architectural style to developing a single application as a suite of small services
+
+Service Virtualization: helps in simulating application dependencies and begin testing earlier
+
+Infra as Code: This involves writing code using a high level or descriptive language to manage configurations and also create infrastructure.
+
+Containerization: It allows VM's to share a single host OS and relevant binaries.
